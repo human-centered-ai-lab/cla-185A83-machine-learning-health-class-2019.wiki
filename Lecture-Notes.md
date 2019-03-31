@@ -1,10 +1,14 @@
 Welcome to the cla-185A83-machine-learning-health-class-2019 wiki!
 
-Here students find some notes to the lectures.
+Here students find some notes to the lectures. Abbreviation AI = Artificial Intelligence, ML = Machine Learning, DL = Deep Learning, for a discussion on the differences please refer to: [https://hci-kdd.org/2017/11/11/difference-ai-ml/](https://hci-kdd.org/2017/11/11/difference-ai-ml/)
 
 # Lecture 01
 
 In the first lecture we learned Lecture we became an broad overview on the differences between automatic machine learnig and interactive machine learning and discussed a few future challenges of the whole machine learning and knowledge extraction piple (short: MAKE). The acronym MAKE shall emphasize the integrative ML approach, where at first we learn from prior data, then extract knowledge in order to generalize and to detect certain patterns in the data and use these to make predictions and help to make decisons under uncertainty. Please take into consideration that particularly in the health informatics domain the grand goal is in understandability, re-traceability and explainability.
+
+# Lecture 02
+
+In the second lecture we learned that medical action is permanent decsion making under uncertainty within limited time (“5 -Minutes”). The problem of the most successful AI/ML methods (e.g. deep learning, DL) is that they are often considered to be “black-boxes” (which is of courese not quite true). However, even if we understand the underlying mathematical and theoretical principles, it is difficult to re-enact and to answer the question of _why_ a certain machine decision has been reached. A general serious drawback is that such models have no explicit declarative knowledge representation, hence have difficulty in generating the required explanatory structures – the context – which considerably limits the achievement of their full potential. Interestingly the “old symbolic and logic based AI-approaches” did have such explanatory structures, at least for a very narrow domain space. One future goal is in implicit knowledge elicitation through efficient human-AI interfaces.
 
 
 
