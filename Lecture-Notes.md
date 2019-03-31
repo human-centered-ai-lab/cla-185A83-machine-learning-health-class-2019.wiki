@@ -15,32 +15,16 @@ In the second lecture we learned that medical action is permanent decsion making
 In the third lecture at first the tutor Anna Saranti reviewed the Layer-wised Relevance Propagation Method (LRP) of the Müller-Group Berlin. In particular Anna explained the principles of Taylor decomposition and the pixel-wise decompostion of a function (via gradient to a heatmap). Afterwards Anna explained the tasks:
 
 The task contains two parts
-1. Use the equations above to compute numerically the relevance of all layers of the network depicted in the figure.
-		\item Use your own weight values ($w_{ij}$), but think on weighting schemes that are typically used in neural networks.\\
-		See \url{https://keras.io/initializers/}
-		\item Verify that the conservation and positivity rules properties apply.
-		\item Provide descriptions of the interpretations
-	\end{itemize}
-\item Programmatic task
-	\begin{itemize}
-		\item Install Python 3.5.+ and the relevant libraries.
-		\item Provide descriptions of the interpretations of the relevance images with respect to the input images as well as their differences
-	\end{itemize}
-\end{enumerate}
+1. Use the equations shown in the slides to compute numerically the relevance of all layers of the network depicted in the figure.
+		a) Use your own weight values ($w_{ij}$), but think on weighting schemes that are typically used in neural networks.		See \url{https://keras.io/initializers/}
+		b) Verify that the conservation and positivity rules properties apply.
+		c) Provide descriptions of the interpretations
 
+2. Programmatic task
+	a) Install Python 3.5.+ and the relevant libraries.
+	b) Provide descriptions of the interpretations of the relevance images with respect to the input images as well as their differences
+	
 
-
-\begin{enumerate}
-\item Python libraries
-	\begin{itemize}
-		\item \url{https://www.tensorflow.org/}, \url{https://mxnet.apache.org/}
-		\item \url{https://keras.io/}
-		\item \url{https://github.com/albermax/innvestigate}
-		\item Run the \texttt{examples/readme\_code\_snippet.py} with any of the \texttt{.jpg} figures in the \texttt{examples/images} folder (line 37)
-		\item Adapt line 54 to select a different analyzer
-		\item Python IDE: \url{https://www.jetbrains.com/pycharm/}
-	\end{itemize}
-\end{enumerate}
 
 
 
