@@ -15,7 +15,6 @@ In the second lecture we learned that medical action is permanent decsion making
 In the third lecture at first the tutor Anna Saranti reviewed the Layer-wised Relevance Propagation Method (LRP) of the Müller-Group Berlin. In particular Anna explained the principles of Taylor decomposition and the pixel-wise decompostion of a function (via gradient to a heatmap). Afterwards Anna explained the tasks:
 
 The task contains two parts
-\begin{enumerate}
 \item Numerical task
 	\begin{itemize}
 		\item Use the equations above to compute numerically the relevance of all layers of the network depicted in the figure.
@@ -31,9 +30,7 @@ The task contains two parts
 	\end{itemize}
 \end{enumerate}
 
-\end{frame}
-% -------------------------------------------------------------------------------------------------
-\begin{frame}{Task (2/2)}
+
 
 \begin{enumerate}
 \item Python libraries
