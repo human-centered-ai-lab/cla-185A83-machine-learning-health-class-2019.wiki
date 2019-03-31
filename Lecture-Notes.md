@@ -14,10 +14,8 @@ In the second lecture we learned that medical action is permanent decsion making
 
 In the third lecture at first the tutor Anna Saranti reviewed the Layer-wised Relevance Propagation Method (LRP) of the Müller-Group Berlin. In particular Anna explained the principles of Taylor decomposition and the pixel-wise decompostion of a function (via gradient to a heatmap). Afterwards Anna explained the tasks:
 
-The task contains of two parts
-\item Numerical task
-	\begin{itemize}
-		\item Use the equations above to compute numerically the relevance of all layers of the network depicted in the figure.
+The task contains two parts
+1. Use the equations above to compute numerically the relevance of all layers of the network depicted in the figure.
 		\item Use your own weight values ($w_{ij}$), but think on weighting schemes that are typically used in neural networks.\\
 		See \url{https://keras.io/initializers/}
 		\item Verify that the conservation and positivity rules properties apply.
