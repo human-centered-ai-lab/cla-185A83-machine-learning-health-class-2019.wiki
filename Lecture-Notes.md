@@ -12,6 +12,6 @@ In the second lecture we learned that medical action is permanent decsion making
 
 # Lecture 03
 
-In the third lecture at first the tutor Anna Saranti 
+In the third lecture at first the tutor Anna Saranti reviewed the Layer-wised Relevance Propagation Method (LRP) of the Müller-Group Berlin. In particular Anna explained the principles of Taylor decomposition and the pixel-wise decompostion of a function (via gradient to a heatmap). 
 
 
