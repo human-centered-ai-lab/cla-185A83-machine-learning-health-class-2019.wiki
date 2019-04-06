@@ -23,6 +23,10 @@ The task contains two parts
 2. Programmatic task
 	a) Install Python 3.5.+ and the relevant libraries.
 	b) Provide descriptions of the interpretations of the relevance images with respect to the input images as well as their differences
+
+# Lecture 04
+
+In the fourth lecture of our machine learning for health informatics course we discussed some preliminaries to better understand the upcoming tutorial by Florian Endel on probabilistic programming. From an eagle's eye we got a very coarse overview on some basics on graphical models to prepare for the idea of Monte Carlo sampling from probability distributions based on Markov Chains (MCMC). This is not only very important, it is awesome, as it is similar as our brain may work and demonstrates again the usefulness of probabilistic approaches to understand our world (thanks to Thomas Bayes, richard Price and most of all Pierre Simon de Laplace). It allows for computing hierachical models having a large number of unknown parameters and also works well for rare event sampling wich is often the case in our health informatics domain.  We started our discussion again with reasoning under uncertainty and learned some basics on graphical models. One particular MCMC method is the so-called Metropolis-Hastings algorithm which obtains a sequence of random samples from high-dimensional probability distributions - which we are often challenged in the health domain. Note: The algorithm is among the top 10 most important algorithms (ever) and is named after Nicholas METROPOLIS (1915-1999) and Wilfred K. HASTINGS (1930-2016); the former found it in 1953 and the latter generalized it in 1970 (remember: Generalization is a grand goal in science).
 	
 
 
